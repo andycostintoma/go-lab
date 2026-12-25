@@ -7,3 +7,6 @@
 [submodule "ride_sharing_app/code"]
 	path = ride_sharing_app/code
 	url = https://github.com/andycostintoma/ride-sharing-app.git
+[submodule "mallbots"]
+	path = mallbots
+	url = git@github.com:andycostintoma/mallbots.git
